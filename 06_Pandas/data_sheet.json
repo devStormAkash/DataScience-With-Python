@@ -1,0 +1,44 @@
+{
+  "employees": [
+    {
+      "id": 101,
+      "name": "Alice",
+      "age": 25,
+      "department": "Engineering",
+      "salary": 75000,
+      "skills": ["Python", "C++", "SQL"],
+      "remote": true,
+      "manager": null
+    },
+    {
+      "id": 102,
+      "name": "Bob",
+      "age": 30,
+      "department": "Data Science",
+      "salary": 85000,
+      "skills": ["Python", "Machine Learning", "R"],
+      "remote": false,
+      "manager": "Alice"
+    },
+    {
+      "id": 103,
+      "name": "Charlie",
+      "age": 28,
+      "department": "Engineering",
+      "salary": 70000,
+      "skills": ["Java", "Spring Boot"],
+      "remote": true,
+      "manager": "Alice"
+    },
+    {
+      "id": 104,
+      "name": "David",
+      "age": 35,
+      "department": "HR",
+      "salary": 60000,
+      "skills": ["Recruitment", "Communication"],
+      "remote": false,
+      "manager": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+,Actor,Movie,Year,Genre,Box_Office_Million_USD,IMDb_Rating,Director,Runtime_Minutes,Language,Awards_Won,Budget_Million_USD
+0,Leonardo DiCaprio,Inception,2010,Sci-Fi,839,8.8,Christopher Nolan,148,English,4,160
+3,Robert Downey Jr.,Avengers Endgame,2019,Action,2798,8.4,Anthony Russo,181,English,7,356
+4,Tom Hanks,Forrest Gump,1994,Drama,678,8.8,Robert Zemeckis,142,English,6,55
+8,Christian Bale,The Dark Knight,2008,Action,1006,9.0,Christopher Nolan,152,English,8,185
+9,Christian Bale,Ford v Ferrari,2019,Sport,225,8.1,James Mangold,152,English,2,98
+11,Keanu Reeves,The Matrix,1999,Sci-Fi,467,8.7,Lana Wachowski,136,English,4,63
+12,Aamir Khan,Dangal,2016,Sport,311,8.3,Nitesh Tiwari,161,Hindi,5,10
+13,Aamir Khan,PK,2014,Comedy,140,8.1,Rajkumar Hirani,153,Hindi,3,13

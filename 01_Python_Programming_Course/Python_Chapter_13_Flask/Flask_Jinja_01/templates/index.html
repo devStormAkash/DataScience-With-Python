@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks of math in Exam</title>
+</head>
+<body>
+       {# This is a Jinja comment and it won't show up in HTML #}
+
+       <h1>Math marks of students</h1>
+       <ul>
+        {% for item in marks %}
+            <li>
+                The score of {{item}} is {{marks.get(item)}}
+            </li>
+            {% if marks.get(item)>80 %}
+                <span>You are doing great</span>
+            {% endif %}
+        {% endfor %}
+       </ul>
+</body>
+</html>

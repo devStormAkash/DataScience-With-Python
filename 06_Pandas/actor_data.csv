@@ -1,0 +1,21 @@
+﻿Actor,Movie,Year,Genre,Box_Office_Million_USD,IMDb_Rating,Director,Runtime_Minutes,Language,Awards_Won,Budget_Million_USD
+Leonardo DiCaprio,Inception,2010,Sci-Fi,839,8.8,Christopher Nolan,148,English,4,160
+Leonardo DiCaprio,The Revenant,2015,Adventure,533,8,Alejandro G. Inarritu,156,English,3,135
+Robert Downey Jr.,Iron Man,2008,Action,585,7.9,Jon Favreau,126,English,2,140
+Robert Downey Jr.,Avengers Endgame,2019,Action,2798,8.4,Anthony Russo,181,English,7,356
+Tom Hanks,Forrest Gump,1994,Drama,678,8.8,Robert Zemeckis,142,English,6,55
+Tom Hanks,Cast Away,2000,Adventure,429,7.8,Robert Zemeckis,143,English,1,90
+Scarlett Johansson,Lucy,2014,Action,469,6.4,Luc Besson,89,English,0,40
+Scarlett Johansson,Black Widow,2021,Action,379,6.7,Cate Shortland,134,English,1,200
+Christian Bale,The Dark Knight,2008,Action,1006,9,Christopher Nolan,152,English,8,185
+Christian Bale,Ford v Ferrari,2019,Sport,225,8.1,James Mangold,152,English,2,98
+Keanu Reeves,John Wick,2014,Action,86,7.5,Chad Stahelski,101,English,1,20
+Keanu Reeves,The Matrix,1999,Sci-Fi,467,8.7,Lana Wachowski,136,English,4,63
+Aamir Khan,Dangal,2016,Sport,311,8.3,Nitesh Tiwari,161,Hindi,5,10
+Aamir Khan,PK,2014,Comedy,140,8.1,Rajkumar Hirani,153,Hindi,3,13
+Shah Rukh Khan,Jawan,2023,Action,140,7,Atlee,169,Hindi,2,36
+Shah Rukh Khan,Pathaan,2023,Action,130,6.6,Siddharth Anand,146,Hindi,1,30
+Ranbir Kapoor,Animal,2023,Crime,110,6.2,Sandeep Reddy Vanga,201,Hindi,1,24
+Ranbir Kapoor,Sanju,2018,Biography,85,7.7,Rajkumar Hirani,161,Hindi,2,14
+Chris Hemsworth,Thor Ragnarok,2017,Action,865,7.9,Taika Waititi,130,English,2,180
+Chris Hemsworth,Extraction,2020,Action,99,6.8,Sam Hargrave,117,English,0,65
